@@ -198,19 +198,17 @@ docker-compose down -v
 
 1. Find an issue in Prioritized Backlog [here](https://github.com/hackforla/peopledepot/projects/1)
 
-If you joined the team as described in a previous section:
+If you joined the peopledepot repository as described in a previous section:
 
 2. Assign the issue to yourself and move it to "In progress" column.
 3. Follow the steps in the issue description to complete the issue.
 4. Make sure to comment your ETA and Availability when you first assign yourself.
 
-If you don't have privileges and this is your first time fixing an issue:
+If you don't have privileges:
 
 1. Add a comment that you are working on the issue.
 
-### Working on an Issue
-
-#### Create New Branch
+### Create New Branch
 
 Once you have selected an issue to work on, create a branch for that issue.
 
@@ -240,11 +238,11 @@ Create a new branch where you will work on the issue. The branch name should inc
 git checkout -b <new-branch-name>-15
 ```
 
-#### Make Changes
+### Make Changes
 
 Make changes to fix the issue.
 
-#### Pull to Get Most Recent Code
+### Pull to Get Most Recent Code
 
 You can probably skip this if you fix the issue on the same day that you pulled the code.
 
@@ -254,9 +252,7 @@ git pull
 
 **Note:** If you are using Visual studios code you can use the Git graphical user interface to stage your changes. For instructions check out the [Git Gui Wiki](<https://github.com/hackforla/website/wiki/Using-Git-GUI-(Graphical-user-Interface)-in-Visual-Studios-Code>).
 
-**Note:** Remember to run the `precommit-checks.sh` script before each commit until it can be integrated.
-
-##### Add Changed Files to Staging
+### Add Changed Files to Staging
 
 **Make sure you are on your issue branch (instead of `main`)**
 
@@ -278,7 +274,7 @@ Run this command if you want to **add all changes to all file(s) to your commit 
 git add .
 ```
 
-##### Check git status
+### Check git status
 
 This command will list the files that have been staged with green text. These are the files that will be committed (saved) when you run the next command, `git commit`. Please be sure all your staged changes are relevant to the issue you are working on. If you accidentally included unrelated changes, please unstage them before making this commit, and then make a new commit for the unrelated changes. (The commands for unstaging commits are provided in the output of your `git status` command.)
 
@@ -286,7 +282,7 @@ This command will list the files that have been staged with green text. These ar
 git status
 ```
 
-##### Remove Files that you don't want Staged \*\*
+### Remove Files that you don't want Staged \*\*
 
 This command will unstage a file that you don't want included in the commit. The specified file will not be committed (saved) when you run the next command, `git commit`. This only works if the wrong files were added, but they were not yet committed. (See [this tutorial](https://www.atlassian.com/git/tutorials/resetting-checking-out-and-reverting) for an in-depth discussion.) The file will be removed from the staging area, but not actually deleted:
 
@@ -294,7 +290,7 @@ This command will unstage a file that you don't want included in the commit. The
 git reset HEAD “filename.ext”
 ```
 
-#### Run pre-commit Checks
+### Run pre-commit Checks
 
 **Important: before committing each file, make sure to run the pre-commit hook:\***
 
@@ -302,7 +298,7 @@ git reset HEAD “filename.ext”
 ./scripts/precommit-check.sh
 ```
 
-##### Commit Staged Changes
+### Commit Staged Changes
 
 This command saves your work, and prepares it to push to your repository. Use the `-m` flag to quickly add a message to your commit. Your message should be a short description of the changes you made. It will be extremely helpful if other people can understand your message, so try to resist the temptation to be overly cryptic.
 
@@ -312,7 +308,7 @@ To commit your changes with a message, run:
 git commit -m “insert message here”
 ```
 
-**IMPORTANT:** Before you push your local commits to your repository, sync your fork to the main Hack For LA peopledepot repository. Ensure that your local repository is up-to-date with the main site:
+Ensure that your local repository is up-to-date with the main site:
 
 ```bash
 git pull upstream
@@ -325,7 +321,7 @@ You can also sync your fork directly on GitHub by clicking "Sync Fork" at the ri
   <img src="https://docs.github.com/assets/cb-49937/images/help/repository/update-branch-button.png" />
 </details>
 
-##### Push to Upstream (aka, your fork)
+### Push to Upstream (aka, your fork)
 
 Push your local branch to your remote repository:
 
@@ -375,15 +371,9 @@ git push
 
 If you go to your online github repository this should remove the message "This branch is x commit behind peopledepot:main".
 
-### \*\*Creating Issues
-
-To create a new issue, please use the blank issue template (available when you click New Issue). If you want to create an issue for other projects to use, please create the issue in your own repository and send a slack message to one of your hack night hosts with the link.
-
 ## Creating Pull Requests
 
-### How to Make a Pull Request
-
-#### Push All Changes in your Issue Branch
+### Push All Changes in your Issue Branch
 
 Once you are satisfied with your changes, push them to the feature branch you made within your remote repository.
 
@@ -391,7 +381,7 @@ Once you are satisfied with your changes, push them to the feature branch you ma
 git push --set-upstream origin <name-of-branch>
 ```
 
-#### Complete pull request from Github
+### Complete pull request from Github
 
 1. Click the green button to create a Pull Request (PR)
 2. Add a short title in the subject line
@@ -405,11 +395,11 @@ fixes #<issue-number>
 5. Click the green "Create pull request" button
 6. Add the PR to the project board
 
-### \*\*Creating Issues
+## Creating Issues
 
 To create a new issue, please use the blank issue template (available when you click New Issue). If you want to create an issue for other projects to use, please create the issue in your own repository and send a slack message to one of your hack night hosts with the link.
 
-### Pre-commit hooks
+## Pre-commit hooks
 
 The pre-commit hook in git is currently a work in progress.
 
@@ -453,7 +443,7 @@ Installing the pre-commit hooks to git
    pre-commit run test --all-files --hook-stage push
    ```
 
-### Convenience scripts for sanity checks before committing code (assumes bash env)
+## Convenience scripts for sanity checks before committing code (assumes bash env)
 
 1. buildrun.sh - clean, build, and run containers in background mode
 1. lint.sh - lint and and auto-format code
@@ -462,10 +452,6 @@ Installing the pre-commit hooks to git
 1. migrate.sh - run database migrations inside container
 1. precommit-check.sh - sanity checks before committing code
 1. createsuperuser.sh - creates a default superuser (assumes debian env.)
-
-#### Submit a bug
-
-TBD
 
 ## Submitting Bugs for Third Party npm packages
 
