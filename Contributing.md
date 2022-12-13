@@ -6,7 +6,7 @@ Thank you for volunteering your time! The following is a set of guidelines for c
 You will need the following to get started:
 
 
-Join the Repository Team and Google Docs 
+## Join the Repository Team and Google Docs 
 
 This step is optional if this is your first time fixing an issue and you want to try fixing an issue without this step.
 
