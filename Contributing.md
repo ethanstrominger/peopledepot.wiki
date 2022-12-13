@@ -32,8 +32,6 @@ Set up two-factor authentication on your account by following this [guide](https
 
 [VS Code](https://code.visualstudio.com/download) is recommended, but feel free to use a text editor of your choice.
 
-#### Two Factor Authentication
-
 #### Install Git
 
 Before cloning your forked repository to your local machine, you must have Git installed. You can find instructions for installing Git for your operating system [**here**](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
