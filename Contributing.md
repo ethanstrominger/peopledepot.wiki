@@ -5,14 +5,34 @@ Thank you for volunteering your time! The following is a set of guidelines for c
 
 You will need the following to get started:
 
-- a [GitHub account](https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-new-github-account#signing-up-for-a-new-account)
-- A text editor. [VS Code](https://code.visualstudio.com/download) is recommended, but feel free to use a text editor of your choice.
+
+### \*\*Join the Repository Team
+
+This step is optional if this is your first time fixing an issue and you want to try fixing an issue without this step.
+
+In the `hfla-site` Slack channel, send an introductory message with your GitHub handle/username asking to be added to the Hack for LA peopledepot GitHub repository.
+
+**NOTE:** Once you have accepted the GitHub invite (comes via email or in your GitHub notifications), **please do the following**:
+
+Make your own Hack for LA GitHub organization membership public by following this [guide](https://help.github.com/en/articles/publicizing-or-hiding-organization-membership#changing-the-visibility-of-your-organization-membership).
 
 ## Setting Up the Development Environment
 
-\*\* Optional if first or second time doing a fix and want to do your first fix with less setup
-
 ### Pre-requisites
+
+#### Github Account
+
+See [here](https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-new-github-account#signing-up-for-a-new-account) for creating a GitHub account.  If you are not familiar with Git, [this tutorial](https://docs.github.com/en/get-started/quickstart/hello-world) is recommended.
+
+## Two Factor Authentication
+
+Set up two-factor authentication on your account by following this [guide](https://docs.github.com/en/github/authenticating-to-github/configuring-two-factor-authentication).
+
+#### Text Editor
+
+[VS Code](https://code.visualstudio.com/download) is recommended, but feel free to use a text editor of your choice.
+
+#### Two Factor Authentication
 
 #### Install Git
 
@@ -40,17 +60,6 @@ The recommended installation method for your operating system can be found [here
 More on using Docker and the concepts of containerization:
 
 - [Get started with Docker](https://docs.docker.com/get-started/)
-
-### \*\*Join the Repository Team
-
-Optional if first time fixing an issue.
-
-In the `hfla-site` Slack channel, send an introductory message with your GitHub handle/username asking to be added to the Hack for LA peopledepot GitHub repository.
-
-**NOTE:** Once you have accepted the GitHub invite (comes via email or in your GitHub notifications), **please do the following**:
-
-1. Make your own Hack for LA GitHub organization membership public by following this [guide](https://help.github.com/en/articles/publicizing-or-hiding-organization-membership#changing-the-visibility-of-your-organization-membership).
-2. Set up two-factor authentication on your account by following this [guide](https://docs.github.com/en/github/authenticating-to-github/configuring-two-factor-authentication).
 
 ### Fork the Repository
 
