@@ -331,6 +331,30 @@ Alternatively, you can run
 git push
 ```
 
+## Creating Pull Requests
+
+### Push All Changes in your Issue Branch
+
+Once you are satisfied with your changes, push them to the feature branch you made within your remote repository.
+
+```bash
+git push --set-upstream origin <name-of-branch>
+```
+
+### Complete pull request from Github
+
+1. Click the green button to create a Pull Request (PR)
+2. Add a short title in the subject line
+3. In the body of the comment, add the following, replacing `<issue-number>` with the issue you worked on:
+
+```bash
+fixes #<issue-number>
+```
+
+4. Below this, add a brief description of the changes you made
+5. Click the green "Create pull request" button
+6. Add the PR to the project board
+
 # Synch main Changes
 
 Your fork of this repository on GitHub, and your local clone of that fork, will get out of sync with the (upstream) repository as others update the repository. (That's what has happened when you see something like "This branch is 1 commit behind peopledepot:main" on the github version of your hackforla repository.)
@@ -366,30 +390,6 @@ git push
 ```
 
 If you go to your online github repository this should remove the message "This branch is x commit behind peopledepot:main".
-
-# Creating Pull Requests
-
-## Push All Changes in your Issue Branch
-
-Once you are satisfied with your changes, push them to the feature branch you made within your remote repository.
-
-```bash
-git push --set-upstream origin <name-of-branch>
-```
-
-## Complete pull request from Github
-
-1. Click the green button to create a Pull Request (PR)
-2. Add a short title in the subject line
-3. In the body of the comment, add the following, replacing `<issue-number>` with the issue you worked on:
-
-```bash
-fixes #<issue-number>
-```
-
-4. Below this, add a brief description of the changes you made
-5. Click the green "Create pull request" button
-6. Add the PR to the project board
 
 # Creating Issues
 
