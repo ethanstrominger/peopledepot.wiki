@@ -6,11 +6,11 @@ Thank you for volunteering your time! The following is a set of guidelines for c
 You will need the following to get started:
 
 
-### \*\*Join the Repository Team
+Join the Repository Team and Google Docs 
 
 This step is optional if this is your first time fixing an issue and you want to try fixing an issue without this step.
 
-In the `hfla-site` Slack channel, send an introductory message with your GitHub handle/username asking to be added to the Hack for LA peopledepot GitHub repository.
+In the `hfla-site` Slack channel, send an introductory message with your GitHub handle/username asking to be added to the Hack for LA peopledepot GitHub repository, have access to the Google Docs Drive, and Figma.
 
 **NOTE:** Once you have accepted the GitHub invite (comes via email or in your GitHub notifications), **please do the following**:
 
@@ -76,9 +76,7 @@ You can fork the hackforla/peopledepot repository by clicking <a href="https://g
 
 The following steps will clone (create) a local copy of the forked repository on your computer.
 
-#### Create `hackforla` Folder\*\*
-
-Create a new folder in your computer that will contain `hackforla` projects.
+1. Create a new folder in your computer that will contain `hackforla` projects.
 
 In your command line interface (Terminal, Git Bash, Powershell), move to where you want your new folder to be placed and create a new folder in your computer that will contain `hackforla` projects. After that, navigate into the folder(directory) you just created.
 
@@ -90,9 +88,7 @@ mkdir hackforla
 cd hackforla
 ```
 
-### Clone
-
-From the hackforla directory created in previous section:
+2. From the hackforla directory created in previous section:
 
 ```bash
 git clone https://github.com/<your_GitHub_user_name>/peopledepot.git
@@ -112,7 +108,7 @@ You should now have a new folder in your `hackforla` folder called `peopledepot`
 cd peopledepot
 ```
 
-#### Verify and Setup Remote References
+### Verify and Setup Remote References
 
 Verify that your local cloned repository is pointing to the correct `origin` URL (that is, the forked repo on your own Github account):
 
@@ -178,7 +174,7 @@ More on using Docker and the concepts of containerization:
 
 4. Browse to the web admin interface at `http://localhost:8000/admin/` and confirm the admin site is running. Use the credentials you created in Step 2 (above) to log in.
 
-#### Stopping Docker
+### Stopping Docker
 
 To stop the service-container, but not destroy it (often sufficient for day-to-day work):
 
