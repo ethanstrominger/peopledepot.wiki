@@ -1,6 +1,8 @@
+[random value]: variable value
+
 This is my [random value] located somewhere in my Markdown document.
 
-[random value]: variable value
+
 
 # How to Contribute to PeopleDepot
 
