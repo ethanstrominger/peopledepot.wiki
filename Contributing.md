@@ -1,11 +1,3 @@
-[random value]: variable value
-
-This is my [random value] located somewhere in my Markdown document.
-
-![text image](./contributing)
-
-[README](./contributing)
-
 # How to Contribute to PeopleDepot
 
 Thank you for volunteering your time! The following is a set of guidelines for contributing to the peopledepot repository, which is hosted on GitHub.
