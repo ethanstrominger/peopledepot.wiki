@@ -24,7 +24,7 @@ Make your own Hack for LA GitHub organization membership public by following thi
 
 See [here](https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-new-github-account#signing-up-for-a-new-account) for creating a GitHub account.  If you are not familiar with Git, [this tutorial](https://docs.github.com/en/get-started/quickstart/hello-world) is recommended.
 
-## Two Factor Authentication
+#### Two Factor Authentication
 
 Set up two-factor authentication on your account by following this [guide](https://docs.github.com/en/github/authenticating-to-github/configuring-two-factor-authentication).
 
