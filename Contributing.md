@@ -2,9 +2,9 @@
 
 This is my [random value] located somewhere in my Markdown document.
 
-![text image](../README.md)
+![text image](./contributing)
 
-[README](../README.md)
+[README](./contributing)
 
 # How to Contribute to PeopleDepot
 
